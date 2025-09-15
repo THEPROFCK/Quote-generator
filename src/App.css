@@ -1,0 +1,51 @@
+.container{
+  background-color: #C1856D;
+  margin: 150px auto;
+  width: 45%;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.quote{
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  align-items: center;
+  color: white;
+  margin: 0 auto;
+
+}
+
+.main{
+  text-align: center;
+  
+}
+
+.author{
+  align-self: flex-end;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.buttons{
+  display: flex;
+  width: 70%;
+  margin: 0 auto;
+  padding: 30px;
+  position: relative;
+}
+
+.generator{
+  position: absolute;
+  right: 30px;
+}
+.btn-quote{
+  padding: 10px;
+  background-color: white;
+  border: none;
+  border-radius: 5px;
+}
+.socials{
+  display: flex;
+  gap: 10px;
+}
